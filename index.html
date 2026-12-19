@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHINOR — Zamonaviy Choy Uyi va Qahva Ustaxonasi</title>
+  <meta name="description" content="CHINOR — Toshkent markazidagi zamonaviy choy uyi, specialty qahva qovurish ustaxonasi va sokin madaniy dam olish maskani.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigatsiya paneli -->
+  <header class="site-header" id="bosh">
+    <div class="container header-inner">
+      <a href="#bosh" class="brand" aria-label="CHINOR bosh sahifa">
+        <svg class="brand-icon" width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 3L16.2 9.4L22.5 7.5L19.4 13.4L24.5 17.5L17.8 18.2L16.8 24.5L14 19.6L11.2 24.5L10.2 18.2L3.5 17.5L8.6 13.4L5.5 7.5L11.8 9.4L14 3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M14 12V25" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">CHINOR</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menyuni ochish yoki yopish">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Asosiy menyu">
+        <a href="#haqimizda">Falsafa</a>
+        <a href="#menyu">Menyu</a>
+        <a href="#juftliklar">Pishiriqlar</a>
+        <a href="#hovli">Hovli</a>
+        <a href="#savollar">Savollar</a>
+        <a href="#band-qilish" class="btn btn--small btn--header">Stol band qilish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero bo'limi -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="CHINOR choy uyi interyeri: sopol choynakdan piyolaga quyilayotgan iliq choy va yog'och panjara soyalari" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow--light hero-stagger">
+          <span class="eyebrow-dot"></span>
+          Toshkent · Choy &amp; Qahva Uyi
+        </p>
+        <h1 class="hero-title hero-stagger">
+          Shoshilmasdan<br>
+          damlanadigan <em>ta’m</em><br>
+          va sokinlik maskani.
+        </h1>
+        <p class="hero-subtitle hero-stagger">
+          Ko‘p yillik chinor soyasidagi zamonaviy choyxona va qahva qovurish ustaxonasi.
+          Bu yerda har bir piyola choy, har bir finjon qahva va har bir suhbat o‘z vaqtini topadi.
+        </p>
+        <div class="hero-actions hero-stagger">
+          <a href="#menyu" class="btn btn--primary">Menyuni ko‘rish</a>
+          <a href="#band-qilish" class="btn btn--ghost-light">Stol band qilish</a>
+        </div>
+      </div>
+
+      <div class="hero-meta-bar">
+        <div class="container hero-meta-inner">
+          <div class="meta-item">
+            <span class="meta-label">Ish vaqti</span>
+            <span class="meta-value">Har kuni · 08:00 — 23:00</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Manzil</span>
+            <span class="meta-value">Taras Shevchenko ko‘chasi, 24</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Kechki muhit</span>
+            <span class="meta-value">Juma–Yakshanba · Akustik musiqa</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Harakatlanuvchi lenta -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Bargli ko‘k va oolong choylar</span><i class="marquee-sep">✦</i>
+        <span>Yengil qovurilgan specialty qahva</span><i class="marquee-sep">✦</i>
+        <span>Qo‘lda yasalgan sopol piyolalar</span><i class="marquee-sep">✦</i>
+        <span>Issiq xamirturushli pishiriqlar</span><i class="marquee-sep">✦</i>
+        <span>Chinor soyasidagi sokin hovli</span><i class="marquee-sep">✦</i>
+        <span>Bargli ko‘k va oolong choylar</span><i class="marquee-sep">✦</i>
+        <span>Yengil qovurilgan specialty qahva</span><i class="marquee-sep">✦</i>
+        <span>Qo‘lda yasalgan sopol piyolalar</span><i class="marquee-sep">✦</i>
+        <span>Issiq xamirturushli pishiriqlar</span><i class="marquee-sep">✦</i>
+        <span>Chinor soyasidagi sokin hovli</span><i class="marquee-sep">✦</i>
+      </div>
+    </div>
+
+    <!-- Biz haqimizda / Falsafa -->
+    <section class="section" id="haqimizda">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="image-frame image-frame--tall">
+            <img src="images/ceramics.jpg" alt="Qo'lda yasalgan mat sopol piyolalar, pour-over qahva idishi, quritilgan anjir va kardamon donalari">
+          </div>
+          <div class="floating-note">
+            <span class="floating-note-label">Ustaxona ruhi</span>
+            <p>Har bir choy va qahva idishi Rishton hamda Toshkent kulollari bilan hamkorlikda maxsus tayyorlanadi.</p>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">Bizning falsafa</p>
+          <h2 class="section-title">Qadimiy choy madaniyati va zamonaviy did uchrashuvi.</h2>
+          <p class="lead-text">
+            CHINOR — shovqinli shahar markazida nafas rostlash uchun yaratilgan kichik voha.
+            Biz o‘zbek mehmondo‘stligining iliqligini minimalistik me’morchilik va dunyoning
+            eng yaxshi choy hamda qahva an’analari bilan birlashtirdik.
+          </p>
+
+          <div class="pillars">
+            <article class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Toza va bargli choylar</h3>
+                <p>Yaponiyadan Farg‘ona vodiysi giyohlarigacha — sun’iy xushbo‘ylantirgichlarsiz, to‘g‘ri haroratda damlanadigan 18 dan ortiq nav.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Kichik hajmda qovurilgan don</h3>
+                <p>Efiopiya, Kolumbiya va Braziliya arabika donlari haftasiga ikki marta ustaxonamizda yengil va o‘rta darajada qovuriladi.</p>
+              </div>
+            </article>
+            <article class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>O‘ylangan sokin muhit</h3>
+                <p>Tabiiy travertin, yong‘oq yog‘ochi, iliq chiroqlar va baland bo‘lmagan musiqa — ish, kitob o‘qish yoki yaqinlar bilan suhbat uchun qulay.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat">
+              <strong>18+</strong>
+              <span>Saralangan choy navlari</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Arabika specialty qahva</span>
+            </div>
+            <div class="stat">
+              <strong>1968</strong>
+              <span>Hovlidagi chinor yili</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menyu bo'limi (sof CSS tablar bilan) -->
+    <section class="section section--sand" id="menyu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <p class="eyebrow">Mavsumiy menyu</p>
+            <h2 class="section-title">Har bir piyola — o‘ziga xos hikoya.</h2>
+          </div>
+          <p class="menu-note">
+            Barcha choylar sopol choynakda (500 ml) tortiladi va ikki-uch marta qayta damlash uchun issiq suv bilan beriladi.
+          </p>
+        </div>
+
+        <!-- CSS-only filter radio tugmalari -->
+        <div class="menu-filter-system">
+          <input type="radio" name="menu-cat" id="tab-all" class="filter-input" checked>
+          <input type="radio" name="menu-cat" id="tab-tea" class="filter-input">
+          <input type="radio" name="menu-cat" id="tab-coffee" class="filter-input">
+          <input type="radio" name="menu-cat" id="tab-pastry" class="filter-input">
+
+          <div class="filter-tabs" role="tablist" aria-label="Menyu bo'limlari">
+            <label for="tab-all" class="filter-tab">Barchasi</label>
+            <label for="tab-tea" class="filter-tab">Choylar</label>
+            <label for="tab-coffee" class="filter-tab">Qahvalar</label>
+            <label for="tab-pastry" class="filter-tab">Pishiriqlar</label>
+          </div>
+
+          <div class="menu-grid">
+            <!-- Choylar -->
+            <article class="menu-card" data-category="tea">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--olive">Mashhur</span>
+                <span class="menu-price">42 000 so‘m</span>
+              </div>
+              <h3>Samarqand za’faronli ko‘k choy</h3>
+              <p>95-sonli bargli ko‘k choy, haqiqiy za’faron tolalari, quritilgan o‘rik va yalpiz barglari bilan.</p>
+            </article>
+
+            <article class="menu-card" data-category="tea">
+              <div class="menu-card-top">
+                <span class="menu-tag">Mavsumiy</span>
+                <span class="menu-price">48 000 so‘m</span>
+              </div>
+              <h3>Kiyiko‘t va tog‘ asali</h3>
+              <p>Chimyon tog‘laridan terilgan yovvoyi kiyiko‘t, limon po‘stlog‘i va tabiiy oq asal damlamasi.</p>
+            </article>
+
+            <article class="menu-card" data-category="tea">
+              <div class="menu-card-top">
+                <span class="menu-tag">Klassik</span>
+                <span class="menu-price">54 000 so‘m</span>
+              </div>
+              <h3>Sutli oolong (Tie Guan Yin)</h3>
+              <p>Ipakdek yumshoq qaymoq notalari, gulli hid va uzoq saqlanadigan shirin ta’m qoldig‘i.</p>
+            </article>
+
+            <article class="menu-card" data-category="tea">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--amber">Yangi</span>
+                <span class="menu-price">46 000 so‘m</span>
+              </div>
+              <h3>Anor va zanjabil qora choyi</h3>
+              <p>Kuchli Tseylon barglari, yangi siqilgan anor sharbati, zanjabil va bitta dolchin tayoqchasi.</p>
+            </article>
+
+            <!-- Qahvalar -->
+            <article class="menu-card" data-category="coffee">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--olive">Mashhur</span>
+                <span class="menu-price">36 000 so‘m</span>
+              </div>
+              <h3>V60 Pour-Over (Efiopiya)</h3>
+              <p>Toza filtr qahva: jasmin guli, bergamot va pishgan shaftoli ta’mi yaqqol seziladi.</p>
+            </article>
+
+            <article class="menu-card" data-category="coffee">
+              <div class="menu-card-top">
+                <span class="menu-tag">Klassik</span>
+                <span class="menu-price">34 000 so‘m</span>
+              </div>
+              <h3>Flat White</h3>
+              <p>Ikki hissa espresso va ipakdek ko‘pirtirilgan sut. Xohishga ko‘ra suli yoki bodom suti bilan.</p>
+            </article>
+
+            <article class="menu-card" data-category="coffee">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--amber">Mualliflik</span>
+                <span class="menu-price">42 000 so‘m</span>
+              </div>
+              <h3>Kardamonli raf qahva</h3>
+              <p>Mayin qaymoq, yanchilgan yashil kardamon va jigarrang qamish shakar bilan tayyorlanadi.</p>
+            </article>
+
+            <article class="menu-card" data-category="coffee">
+              <div class="menu-card-top">
+                <span class="menu-tag">Sovuq</span>
+                <span class="menu-price">38 000 so‘m</span>
+              </div>
+              <h3>Apelsinli Cold Brew</h3>
+              <p>16 soat davomida sovuq usulda damlangan qahva, yangi apelsin bo‘lagi va yengil muz bilan.</p>
+            </article>
+
+            <!-- Pishiriqlar -->
+            <article class="menu-card" data-category="pastry">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--olive">Mashhur</span>
+                <span class="menu-price">38 000 so‘m</span>
+              </div>
+              <h3>Pistali paxlava</h3>
+              <p>Yupqa qatlamli qo‘l xamiri, qovurilgan yashil pista va yengil asal siropida pishirilgan.</p>
+            </article>
+
+            <article class="menu-card" data-category="pastry">
+              <div class="menu-card-top">
+                <span class="menu-tag">Ertalabki</span>
+                <span class="menu-price">32 000 so‘m</span>
+              </div>
+              <h3>Kardamonli kruassan</h3>
+              <p>Sariyog‘li qarsildoq xamir, yangi maydalangan kardamon va vanil qoplamasi bilan issiq tortiladi.</p>
+            </article>
+
+            <article class="menu-card" data-category="pastry">
+              <div class="menu-card-top">
+                <span class="menu-tag menu-tag--amber">Yangi</span>
+                <span class="menu-price">44 000 so‘m</span>
+              </div>
+              <h3>Anjirli tart</h3>
+              <p>Bodomli qumoq asos, yumshoq maskarpone kremi va quritilgan asal anjir bo‘laklari.</p>
+            </article>
+
+            <article class="menu-card" data-category="pastry">
+              <div class="menu-card-top">
+                <span class="menu-tag">Shirinlik</span>
+                <span class="menu-price">36 000 so‘m</span>
+              </div>
+              <h3>San-Sebastyan chizkeyk</h3>
+              <p>O‘rtasi kremsimon yumshoq pishirilgan ispan chizkeyki, qora shokolad sousi bilan.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- To'q rangli aksent bo'lim: Pishiriqlar va juftliklar -->
+    <section class="section section--dark" id="juftliklar">
+      <div class="container pairing-grid">
+        <div class="pairing-content">
+          <p class="eyebrow eyebrow--amber">Ertalabki marosim · 08:00 — 12:00</p>
+          <h2 class="section-title section-title--light">
+            Issiq pishiriqlar va qahva: kunni boshlashning eng sokin usuli.
+          </h2>
+          <p class="lead-text lead-text--light">
+            Har kuni tong saharda novvoyxonamizda xamirturushli kruassanlar, pistali paxlava va
+            yumshoq tartlar pishiriladi. Hidi hovli bo‘ylab taralganda, birinchi finjon qahva ham tayyor bo‘ladi.
+          </p>
+
+          <ul class="pairing-list">
+            <li>
+              <span class="pairing-name">Tonggi juftlik №1</span>
+              <span class="pairing-dots"></span>
+              <span class="pairing-desc">Flat White + Kardamonli kruassan · 58 000 so‘m</span>
+            </li>
+            <li>
+              <span class="pairing-name">Tonggi juftlik №2</span>
+              <span class="pairing-dots"></span>
+              <span class="pairing-desc">Za’faronli choy + Pistali paxlava · 72 000 so‘m</span>
+            </li>
+            <li>
+              <span class="pairing-name">Kechki suhbat</span>
+              <span class="pairing-dots"></span>
+              <span class="pairing-desc">Ikki choynak choy + Shirinliklar to‘plami · 129 000 so‘m</span>
+            </li>
+          </ul>
+
+          <a href="#band-qilish" class="btn btn--amber">Tonggi stolni band qilish</a>
+        </div>
+
+        <div class="pairing-visual">
+          <div class="image-frame image-frame--landscape">
+            <img src="images/bakery.jpg" alt="Yong'oq yog'och stol ustida pistali paxlava, kardamonli kruassan va flat white qahva">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hovli va muhit bo'limi -->
+    <section class="section" id="hovli">
+      <div class="container courtyard-grid">
+        <div class="courtyard-content">
+          <p class="eyebrow">Hovli va muhit</p>
+          <h2 class="section-title">Katta chinor ostida shaharni unutish mumkin.</h2>
+          <p class="lead-text">
+            Ichki zalning orqa eshigidan o‘tishingiz bilan shovqin bosiladi. 1968-yildan beri o‘sib
+            turgan ulkan chinor soyasi, kichik suv ariqchasi va kechqurun yonadigan jez chiroqlar
+            boshqa bir olamni eslatadi.
+          </p>
+
+          <div class="amenities">
+            <div class="amenity">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                <line x1="12" y1="20" x2="12.01" y2="20"/>
+              </svg>
+              <span>Tezkor Wi-Fi va rozetkalar</span>
+            </div>
+            <div class="amenity">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+              <span>O‘zbek va jahon adabiyoti javoni</span>
+            </div>
+            <div class="amenity">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18V5l12-2v13"/>
+                <circle cx="6" cy="18" r="3"/>
+                <circle cx="18" cy="16" r="3"/>
+              </svg>
+              <span>Dam olish kunlari jonli akustika</span>
+            </div>
+            <div class="amenity">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span>Avtoturargoh va qulay kirish</span>
+            </div>
+          </div>
+
+          <blockquote class="editorial-quote">
+            <p>“Toshkentda shoshilmasdan o‘tirib, bir choynak choy ustida uzoq suhbatlashish uchun eng chiroyli joy.”</p>
+            <cite>— Shahnoza Karimova, mehmon</cite>
+          </blockquote>
+        </div>
+
+        <div class="courtyard-visual">
+          <div class="image-frame image-frame--landscape">
+            <img src="images/courtyard.jpg" alt="Katta chinor daraxti ostidagi sokin hovli, yog'och stollar, issiq jez chiroqlar va kichik suv ariqchasi">
+          </div>
+          <div class="caption-line">
+            <span>Chinorli ichki hovli · 28 o‘rin</span>
+            <span>Har kuni kechgacha ochiq</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ko'p beriladigan savollar (sof HTML details/summary) -->
+    <section class="section section--sand" id="savollar">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Savol-javoblar</p>
+          <h2 class="section-title">Tashrifdan oldin bilishingiz foydali.</h2>
+          <p class="lead-text">
+            Agar boshqa savollaringiz bo‘lsa, bizga telefon orqali bog‘lanishingiz yoki
+            to‘g‘ridan-to‘g‘ri hovlimizga kirib kelishingiz mumkin.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Noutbuk bilan kelib ishlash mumkinmi?</summary>
+            <p>Albatta. Ichki zalimizdagi uzun yong‘oq stolida har bir o‘rin yonida rozetka mavjud va bepul tezkor Wi-Fi ishlaydi. Dam olish kunlari kechki soat 18:00 dan keyin esa hovlini suhbat va musiqa muhitiga bag‘ishlaymiz.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Oldindan stol band qilish shartmi?</summary>
+            <p>Ish kunlari odatda bo‘sh o‘rinlar topiladi. Ammo juma, shanba va yakshanba oqshomlarida chinor ostidagi stollarni kamida bir kun oldin band qilishni tavsiya qilamiz.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O‘simlik suti va shakarsiz pishiriqlar bormi?</summary>
+            <p>Ha, barcha sutli qahvalarimizni suli yoki bodom sutida tayyorlab beramiz. Menyuda shakarsiz va glutensiz xurmo-yong‘oqli shirinliklar ham doimo mavjud.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kichik tadbirlar yoki kitob taqdimotlari o‘tkazish mumkinmi?</summary>
+            <p>Ha, 15–25 kishilik ijodiy uchrashuvlar, mahorat darslari va kitob klublari uchun zalimizni tonggi yoki kunduzgi soatlarda bron qilish mumkin.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stol band qilish bo'limi -->
+    <section class="section" id="band-qilish">
+      <div class="container booking-wrapper">
+        <div class="booking-info">
+          <p class="eyebrow">Tashrif buyuring</p>
+          <h2 class="section-title">Siz uchun qulay stolni tayyorlab qo‘yamiz.</h2>
+          <p class="lead-text">
+            Ma’lumotlaringizni qoldiring — ma’murimiz tez orada bog‘lanib, vaqtni tasdiqlaydi.
+          </p>
+
+          <div class="contact-details">
+            <div>
+              <span class="contact-label">Telefon</span>
+              <a href="tel:+998712004567" class="contact-value">+998 71 200 45 67</a>
+            </div>
+            <div>
+              <span class="contact-label">Elektron pochta</span>
+              <a href="mailto:salom@chinor.uz" class="contact-value">salom@chinor.uz</a>
+            </div>
+            <div>
+              <span class="contact-label">Manzil</span>
+              <span class="contact-value">Toshkent sh., Taras Shevchenko ko‘chasi, 24</span>
+            </div>
+            <div>
+              <span class="contact-label">Ish tartibi</span>
+              <span class="contact-value">Har kuni 08:00 dan 23:00 gacha</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form" action="#tasdiq" method="get">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="guest-name">Ismingiz</label>
+              <input type="text" id="guest-name" name="ism" placeholder="Masalan, Sardor" required>
+            </div>
+            <div class="form-field">
+              <label for="guest-phone">Telefon raqamingiz</label>
+              <input type="tel" id="guest-phone" name="telefon" placeholder="+998 90 123 45 67" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="guest-date">Sana</label>
+              <input type="date" id="guest-date" name="sana" required>
+            </div>
+            <div class="form-field">
+              <label for="guest-time">Vaqt</label>
+              <input type="time" id="guest-time" name="vaqt" value="18:30" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="guest-count">Mehmonlar soni</label>
+              <select id="guest-count" name="mehmonlar">
+                <option value="2">2 kishi</option>
+                <option value="3">3 kishi</option>
+                <option value="4">4 kishi</option>
+                <option value="6">5–6 kishi</option>
+                <option value="8">7+ kishi</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="guest-zone">Qaysi qism</label>
+              <select id="guest-zone" name="hudud">
+                <option value="hovli">Chinorli hovli</option>
+                <option value="ichki">Ichki sokin zal</option>
+                <option value="farqsiz">Farqi yo‘q</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="guest-note">Qo‘shimcha istak (ixtiyoriy)</label>
+            <textarea id="guest-note" name="izoh" rows="3" placeholder="Deraza yonidagi stol, tug‘ilgan kun yoki maxsus choy..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">Stolni band qilish</button>
+          <p class="form-hint">Eslatma: bu namuna sayt — forma yuborilganda tasdiq oynasi ochiladi.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pure CSS tasdiq oynasi (:target) -->
+  <div id="tasdiq" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tasdiq-title">
+    <div class="modal-card">
+      <div class="modal-icon" aria-hidden="true">✓</div>
+      <h2 id="tasdiq-title">So‘rovingiz qabul qilindi</h2>
+      <p>
+        CHINORni tanlaganingiz uchun rahmat! Bu namuna sahifa bo‘lgani uchun ma’lumotlar serverga yuborilmaydi,
+        ammo haqiqiy saytda administratorimiz siz bilan 10 daqiqa ichida bog‘lanar edi.
+      </p>
+      <a href="#band-qilish" class="btn btn--primary">Yopish</a>
+    </div>
+  </div>
+
+  <!-- Pastki qism (Footer) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <p class="footer-tagline">
+            Toshkentning iliq soyasi. Sokin choy ichish, yangi qovurilgan qahva tatish va
+            chiroyli suhbatlar uchun yaratilgan maskan.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h3>Sahifalar</h3>
+          <a href="#haqimizda">Falsafa</a>
+          <a href="#menyu">Menyu</a>
+          <a href="#juftliklar">Pishiriqlar</a>
+          <a href="#hovli">Hovli</a>
+        </div>
+        <div class="footer-col">
+          <h3>Aloqa</h3>
+          <a href="tel:+998712004567">+998 71 200 45 67</a>
+          <a href="mailto:salom@chinor.uz">salom@chinor.uz</a>
+          <span>Taras Shevchenko, 24</span>
+        </div>
+        <div class="footer-col">
+          <h3>Ijtimoiy tarmoqlar</h3>
+          <a href="#bosh">Instagram</a>
+          <a href="#bosh">Telegram</a>
+          <a href="#bosh">Yandex Xarita</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">CHINOR</div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CHINOR — Choy &amp; Qahva Uyi. Barcha huquqlar himoyalangan.</span>
+        <span>Faqat HTML va CSS yordamida yaratilgan.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
